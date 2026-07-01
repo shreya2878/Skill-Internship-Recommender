@@ -30,23 +30,6 @@ skill-internship-recommender/
 
 ---
 
-## 🧮 Matchmaking Compatibility Algorithm
-
-The recommendation engine calculates a student's **Compatibility Index** against active internships using set theory operations on arrays.
-
-Given:
-*   $S$: The set of skills acquired by a student.
-*   $R$: The set of skills required for an internship vacancy.
-
-The matching score is computed as the cardinality of the intersection divided by the cardinality of the required set:
-
-$$\text{Compatibility Index} = \left( \frac{|S \cap R|}{|R|} \right) \times 100\%$$
-
-### Complexity Analysis
-*   **Time Complexity**: $O(N \times M)$ where $N$ is the number of posted internships and $M$ is the average number of required skills, calculated on lookup using array intersection routines.
-*   **Ranking**: Recommendations are sorted in descending order (highest matching index first).
-
----
 
 ## 🚀 Key Technical Features
 
